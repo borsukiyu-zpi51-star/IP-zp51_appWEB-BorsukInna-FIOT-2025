@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCity - АІС Медичних Організацій</title>
+</head>
+<body>
+
+    <header>
+        <h1>АІС "MedCity"</h1>
+        <p>Єдина інформаційна система медичних закладів міста</p>
+        <nav>
+            <a href="logic.html">>> Читати опис бізнес-логіки та вимог</a>
+        </nav>
+    </header>
+
+    <hr> <main>
+
+        <section>
+            <h2>Про нашу систему</h2>
+            <p>Система об'єднує лікарні, поліклініки та лабораторії для ефективного лікування пацієнтів.</p>
+            <img src="medcity.png" alt="Фото медичного закладу" width="400">
+        </section>
+
+        <section>
+            <h2>Наші відділення</h2>
+            <ul>
+                <li>Хірургічне відділення</li>
+                <li>Терапевтичне відділення</li>
+                <li>Стоматологія</li>
+                <li>Рентгенологія</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Чергові лікарі сьогодні</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>ПІБ Лікаря</th>
+                        <th>Спеціалізація</th>
+                        <th>Науковий ступінь</th>
+                        <th>Кабінет</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Петренко Іван Іванович</td>
+                        <td>Хірург</td>
+                        <td>Доцент</td>
+                        <td>205</td>
+                    </tr>
+                    <tr>
+                        <td>Сидорова Олена Петрівна</td>
+                        <td>Терапевт</td>
+                        <td>Кандидат наук</td>
+                        <td>101</td>
+                    </tr>
+                    <tr>
+                        <td>Коваленко Сергій Олегович</td>
+                        <td>Стоматолог</td>
+                        <td>-</td>
+                        <td>304</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Пошук пацієнта в базі</h2>
+            <form action="#">
+                <label for="patientName">Прізвище пацієнта:</label><br>
+                <input type="text" id="patientName" name="patientName" placeholder="Введіть прізвище"><br><br>
+
+                <label for="hospital">Оберіть лікарню:</label><br>
+                <select id="hospital" name="hospital">
+                    <option value="main">Центральна міська лікарня</option>
+                    <option value="poly1">Поліклініка №1</option>
+                    <option value="poly2">Поліклініка №2</option>
+                </select><br><br>
+
+                <button type="submit">Знайти пацієнта</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2025 MedCity Project. Розроблено студентом групи ІС-XX.</p>
+    </footer>
+
+</body>
+</html>
